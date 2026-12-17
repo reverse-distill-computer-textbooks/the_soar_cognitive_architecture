@@ -1,0 +1,66 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Introduction to Soar"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Requirements for a general architecture"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Problem spaces as a computation model"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Implementing problem spaces with Soar"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. What happens when a decision cannot proceed"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Turning prior reasoning into rules"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Tuning operator preferences with feedback"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Retrieving persistent structured facts"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Retrieving particular past situations"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Spatial and visual reasoning"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Appraisal and control"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Combining architectural capabilities"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Application patterns and scaling"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Evaluate the whole architecture"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "References and review"
+  }
+]

@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. Introduction to Soar](docs/01.md)
+- [2. Requirements for a general architecture](docs/02.md)
+- [3. Problem spaces as a computation model](docs/03.md)
+- [4. Implementing problem spaces with Soar](docs/04.md)
+- [5. What happens when a decision cannot proceed](docs/05.md)
+- [6. Turning prior reasoning into rules](docs/06.md)
+- [7. Tuning operator preferences with feedback](docs/07.md)
+- [8. Retrieving persistent structured facts](docs/08.md)
+- [9. Retrieving particular past situations](docs/09.md)
+- [10. Spatial and visual reasoning](docs/10.md)
+- [11. Appraisal and control](docs/11.md)
+- [12. Combining architectural capabilities](docs/12.md)
+- [13. Application patterns and scaling](docs/13.md)
+- [14. Evaluate the whole architecture](docs/14.md)
+- [References and review](docs/references.md)
